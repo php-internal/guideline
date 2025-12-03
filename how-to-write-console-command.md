@@ -73,7 +73,7 @@ These services are accessible through the container:
 **File Paths**: Always use `Path` value object instead of raw strings:
 
 ```php
-use Internal\DLoad\Module\Common\FileSystem\Path;
+use Internal\Path;
 
 // ✅ Preferred
 private function getConfigPath(InputInterface $input): Path
@@ -250,7 +250,7 @@ declare(strict_types=1);
 
 namespace Internal\DLoad\Command;
 
-use Internal\DLoad\Module\Common\FileSystem\Path;
+use Internal\Path;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputArgument;
